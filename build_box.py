@@ -83,8 +83,8 @@ SC = (160.0, 252.0)
 
 # bow
 BX, BY = CX, YBOW
-loop_dx, loop_dy = 34.0, -9.0
-rx, ry = 30.0, 14.5
+loop_dx, loop_dy = 34.0, -7.0
+rx, ry = 31.0, 14.5
 
 SVG = f'''<svg id="giftSvg" viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
   <defs>
@@ -194,16 +194,20 @@ SVG = f'''<svg id="giftSvg" viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/
 
       <!-- bow -->
       <g id="bowGRP">
+        <ellipse cx="{BX - loop_dx}" cy="{BY + loop_dy + 3}" rx="{rx*1.02}" ry="{ry*1.05}"
+                 transform="rotate(-15 {BX - loop_dx} {BY + loop_dy + 3})" fill="#6e0a18" opacity="0.42"/>
+        <ellipse cx="{BX + loop_dx}" cy="{BY + loop_dy + 3}" rx="{rx*1.02}" ry="{ry*1.05}"
+                 transform="rotate(15 {BX + loop_dx} {BY + loop_dy + 3})" fill="#6e0a18" opacity="0.38"/>
         <ellipse cx="{BX - loop_dx}" cy="{BY + loop_dy}" rx="{rx}" ry="{ry}"
-                 transform="rotate(-16 {BX - loop_dx} {BY + loop_dy})" fill="url(#gBow)"/>
+                 transform="rotate(-15 {BX - loop_dx} {BY + loop_dy})" fill="url(#gBow)" stroke="#b17a10" stroke-opacity="0.35" stroke-width="0.8"/>
         <ellipse cx="{BX + loop_dx}" cy="{BY + loop_dy}" rx="{rx}" ry="{ry}"
-                 transform="rotate(16 {BX + loop_dx} {BY + loop_dy})" fill="url(#gBow)"/>
-        <ellipse cx="{BX - loop_dx}" cy="{BY + loop_dy - 1}" rx="{rx*0.36}" ry="{ry*0.26}"
-                 transform="rotate(-16 {BX - loop_dx} {BY + loop_dy - 1})" fill="#c98a12" opacity="0.42"/>
-        <ellipse cx="{BX + loop_dx}" cy="{BY + loop_dy - 1}" rx="{rx*0.36}" ry="{ry*0.26}"
-                 transform="rotate(16 {BX + loop_dx} {BY + loop_dy - 1})" fill="#c98a12" opacity="0.34"/>
-        <ellipse cx="{BX}" cy="{BY}" rx="11" ry="10" fill="url(#gBow)" stroke="#b47c11" stroke-opacity="0.35" stroke-width="1"/>
-        <ellipse cx="{BX - 4}" cy="{BY - 4}" rx="4" ry="3.2" fill="#fff8dd" opacity="0.55"/>
+                 transform="rotate(15 {BX + loop_dx} {BY + loop_dy})" fill="url(#gBow)" stroke="#b17a10" stroke-opacity="0.3" stroke-width="0.8"/>
+        <ellipse cx="{BX - loop_dx - 6}" cy="{BY + loop_dy - 5}" rx="{rx*0.42}" ry="{ry*0.26}"
+                 transform="rotate(-15 {BX - loop_dx - 6} {BY + loop_dy - 5})" fill="#fff8dc" opacity="0.5"/>
+        <ellipse cx="{BX + loop_dx - 6}" cy="{BY + loop_dy - 5}" rx="{rx*0.38}" ry="{ry*0.22}"
+                 transform="rotate(15 {BX + loop_dx - 6} {BY + loop_dy - 5})" fill="#fff8dc" opacity="0.42"/>
+        <ellipse cx="{BX}" cy="{BY}" rx="12" ry="11" fill="url(#gBow)" stroke="#a86f0d" stroke-opacity="0.35" stroke-width="1"/>
+        <ellipse cx="{BX - 4}" cy="{BY - 4}" rx="4.4" ry="3.4" fill="#fff8dd" opacity="0.6"/>
       </g>
     </g>
   </g>
