@@ -1,0 +1,111 @@
+<svg id="giftSvg" viewBox="0 0 320 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gLidTop" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#ff92a6"/>
+      <stop offset="0.55" stop-color="#ff6b86"/>
+      <stop offset="1" stop-color="#f0466b"/>
+    </linearGradient>
+    <linearGradient id="gLidR" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#ff5674"/>
+      <stop offset="1" stop-color="#c2173b"/>
+    </linearGradient>
+    <linearGradient id="gLidL" x1="1" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#d92a4e"/>
+      <stop offset="1" stop-color="#8e0c28"/>
+    </linearGradient>
+    <linearGradient id="gBodyR" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#e8365c"/>
+      <stop offset="0.5" stop-color="#c8173c"/>
+      <stop offset="1" stop-color="#8d0722"/>
+    </linearGradient>
+    <linearGradient id="gBodyL" x1="1" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#b31134"/>
+      <stop offset="1" stop-color="#630315"/>
+    </linearGradient>
+    <linearGradient id="gGoldTop" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#ffeaa7"/>
+      <stop offset="0.45" stop-color="#ffd15c"/>
+      <stop offset="1" stop-color="#e6a127"/>
+    </linearGradient>
+    <linearGradient id="gGoldSide" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0" stop-color="#ffd881"/>
+      <stop offset="0.5" stop-color="#f3b33c"/>
+      <stop offset="1" stop-color="#b97a12"/>
+    </linearGradient>
+    <linearGradient id="gGoldDark" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0" stop-color="#eab347"/>
+      <stop offset="1" stop-color="#96600a"/>
+    </linearGradient>
+    <radialGradient id="gCavity" cx="0.5" cy="0.5" r="0.55">
+      <stop offset="0" stop-color="#ffe9b0" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#ff8a3c" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#4a0413" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="gBow" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#fff3c4"/>
+      <stop offset="0.5" stop-color="#ffd35f"/>
+      <stop offset="1" stop-color="#d99a1c"/>
+    </radialGradient>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g id="boxRoot" transform="translate(0,22)">
+    <!-- ground shadow -->
+    <ellipse cx="160" cy="252" rx="118" ry="26" fill="#000" opacity="0.55" filter="url(#softGlow)"/>
+
+    <!-- ============ BODY ============ -->
+    <g id="bodyGRP">
+      <polygon points="160.0,238.0 242.0,197.0 242.0,101.0 160.0,142.0" fill="url(#gBodyR)"/>
+      <polygon points="160.0,238.0 78.0,197.0 78.0,101.0 160.0,142.0" fill="url(#gBodyL)"/>
+      <!-- open cavity (revealed when the lid lifts) -->
+      <polygon points="160.0,142.0 242.0,101.0 160.0,60.0 78.0,101.0" fill="url(#gCavity)" opacity="0.95"/>
+      <!-- ribbon down the front corner -->
+      <polygon points="242.0,101.0 254.0,95.0 172.0,232.0 160.0,238.0" fill="url(#gGoldSide)"/>
+      <polygon points="78.0,101.0 66.0,95.0 148.0,232.0 160.0,238.0" fill="url(#gGoldDark)"/>
+      <!-- edge highlights -->
+      <polyline points="160.0,142.0 160.0,238.0" fill="none" stroke="#ff9fb0" stroke-opacity="0.45" stroke-width="1.2"/>
+      <polyline points="242.0,197.0 160.0,238.0" fill="none" stroke="#ff8fa2" stroke-opacity="0.35" stroke-width="1.2"/>
+      <!-- seam light -->
+      <g id="seamGRP" opacity="0">
+        <polyline points="160.0,149.0 160.0,142.0" fill="none" stroke="#fff6d0" stroke-width="4" filter="url(#softGlow)"/>
+        <polyline points="160.0,149.0 160.0,149.0" fill="none" stroke="#fff6d0" stroke-width="4" filter="url(#softGlow)"/>
+        <polyline points="160.0,142.0 242.0,101.0" fill="none" stroke="#fff6d0" stroke-width="4" filter="url(#softGlow)"/>
+        <polyline points="160.0,142.0 78.0,101.0" fill="none" stroke="#fff6d0" stroke-width="4" filter="url(#softGlow)"/>
+      </g>
+    </g>
+
+    <!-- ============ LID ============ -->
+    <g id="lidGRP">
+      <!-- lid sides -->
+      <polygon points="160.0,149.0 248.26,97.87 248.26,67.87 160.0,119.0" fill="url(#gLidR)"/>
+      <polygon points="160.0,149.0 71.74,97.87 71.74,67.87 160.0,119.0" fill="url(#gLidL)"/>
+      <!-- lid top -->
+      <polygon points="160.0,119.0 248.26,67.87 160.0,23.0 71.74,67.87" fill="url(#gLidTop)"/>
+      <!-- ribbons on lid top -->
+      <polygon points="148.0,112.05 172.0,112.05 172.0,29.1 148.0,29.1" fill="url(#gGoldTop)"/>
+      <polygon points="74.39,83.0 163.61,83.0 -28.35,59.0 74.35,59.0" fill="url(#gGoldTop)" opacity="0.95"/>
+      <!-- ribbons on lid sides -->
+      <polygon points="160.0,149.0 172.0,143.0 172.0,113.0 160.0,119.0" fill="url(#gGoldSide)"/>
+      <polygon points="160.0,149.0 148.0,143.0 148.0,113.0 160.0,119.0" fill="url(#gGoldDark)"/>
+      <!-- lid rim highlight -->
+      <polyline points="71.74,67.87 160.0,119.0 248.26,67.87" fill="none" stroke="#ffb3c2" stroke-opacity="0.55" stroke-width="1.4"/>
+      <polyline points="160.0,23.0 248.26,67.87" fill="none" stroke="#ffffff" stroke-opacity="0.30" stroke-width="1.2"/>
+      <polyline points="160.0,23.0 71.74,67.87" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.2"/>
+      <!-- bow -->
+      <g id="bowGRP">
+        <path d="M160.0,71.0 C140.0,47.0 108.0,49.0 110.0,69.0
+                 C112.0,87.0 138.0,85.0 160.0,71.0 Z" fill="url(#gBow)"/>
+        <path d="M160.0,71.0 C180.0,47.0 212.0,49.0 210.0,69.0
+                 C208.0,87.0 182.0,85.0 160.0,71.0 Z" fill="url(#gBow)"/>
+        <path d="M110.0,69.0 C126.0,63.0 136.0,69.0 146.0,73.0"
+              fill="none" stroke="#a56c0d" stroke-opacity="0.45" stroke-width="1.6"/>
+        <path d="M210.0,69.0 C194.0,63.0 184.0,69.0 174.0,73.0"
+              fill="none" stroke="#a56c0d" stroke-opacity="0.35" stroke-width="1.6"/>
+        <ellipse cx="160.0" cy="71.0" rx="10" ry="9" fill="url(#gBow)" stroke="#b47c11" stroke-opacity="0.35" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+</svg>
