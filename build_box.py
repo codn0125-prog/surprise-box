@@ -194,22 +194,15 @@ SVG = f'''<svg id="giftSvg" viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/
 
       <!-- bow -->
       <g id="bowGRP">
-        <ellipse cx="{BX - loop_dx}" cy="{BY + loop_dy + 3}" rx="{rx*1.02}" ry="{ry*1.05}"
-                 transform="rotate(-15 {BX - loop_dx} {BY + loop_dy + 3})" fill="#6e0a18" opacity="0.42"/>
-        <ellipse cx="{BX + loop_dx}" cy="{BY + loop_dy + 3}" rx="{rx*1.02}" ry="{ry*1.05}"
-                 transform="rotate(15 {BX + loop_dx} {BY + loop_dy + 3})" fill="#6e0a18" opacity="0.38"/>
-        <ellipse cx="{BX - loop_dx}" cy="{BY + loop_dy}" rx="{rx}" ry="{ry}"
-                 transform="rotate(-22 {BX - loop_dx} {BY + loop_dy})" fill="url(#gBow)" stroke="#b17a10" stroke-opacity="0.35" stroke-width="0.8"/>
-        <ellipse cx="{BX + loop_dx}" cy="{BY + loop_dy}" rx="{rx}" ry="{ry}"
-                 transform="rotate(22 {BX + loop_dx} {BY + loop_dy})" fill="url(#gBow)" stroke="#b17a10" stroke-opacity="0.3" stroke-width="0.8"/>
-        <ellipse cx="{BX - loop_dx + 9}" cy="{BY + loop_dy + 2}" rx="{rx*0.45}" ry="{ry*0.55}"
-                 transform="rotate(-22 {BX - loop_dx + 9} {BY + loop_dy + 2})" fill="#a86c08" opacity="0.28"/>
-        <ellipse cx="{BX + loop_dx - 9}" cy="{BY + loop_dy + 2}" rx="{rx*0.45}" ry="{ry*0.55}"
-                 transform="rotate(22 {BX + loop_dx - 9} {BY + loop_dy + 2})" fill="#a86c08" opacity="0.24"/>
-        <path d="M{BX - 42},{BY + 2} q 12,-9 24,-4" fill="none" stroke="#fffbe8" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round" transform="rotate(-22 {BX} {BY})"/>
-        <path d="M{BX + 18},{BY - 12} q 12,-5 24,4" fill="none" stroke="#fffbe8" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round" transform="rotate(22 {BX} {BY})"/>
-        <ellipse cx="{BX}" cy="{BY}" rx="12" ry="11" fill="url(#gBow)" stroke="#a86f0d" stroke-opacity="0.35" stroke-width="1"/>
-        <ellipse cx="{BX - 4}" cy="{BY - 4}" rx="4.4" ry="3.4" fill="#fff8dd" opacity="0.6"/>
+        <ellipse cx="{BX}" cy="{BY + 8}" rx="62" ry="14" fill="#5c0413" opacity="0.5" filter="url(#softGlow)"/>
+        <path d="M{BX},{BY} Q{BX-24},{BY-25} {BX-48},{BY-19} Q{BX-65},{BY-10} {BX-48},{BY+4} Q{BX-24},{BY+13} {BX},{BY} Z" fill="url(#gBow)"/>
+        <path d="M{BX},{BY} Q{BX+24},{BY-25} {BX+48},{BY-19} Q{BX+65},{BY-10} {BX+48},{BY+4} Q{BX+24},{BY+13} {BX},{BY} Z" fill="url(#gBow)"/>
+        <path d="M{BX-10},{BY-1} Q{BX-32},{BY-15} {BX-49},{BY-13}" fill="none" stroke="#fffbe8" stroke-opacity="0.42" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M{BX+10},{BY-1} Q{BX+32},{BY-15} {BX+49},{BY-13}" fill="none" stroke="#fffbe8" stroke-opacity="0.3" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M{BX-14},{BY+5} Q{BX-30},{BY+9} {BX-44},{BY+4}" fill="none" stroke="#a86c08" stroke-opacity="0.35" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M{BX+14},{BY+5} Q{BX+30},{BY+9} {BX+44},{BY+4}" fill="none" stroke="#a86c08" stroke-opacity="0.28" stroke-width="2.2" stroke-linecap="round"/>
+        <ellipse cx="{BX}" cy="{BY}" rx="11" ry="9.5" fill="url(#gBow)" stroke="#a86f0d" stroke-opacity="0.4" stroke-width="1"/>
+        <ellipse cx="{BX - 3.5}" cy="{BY - 3.5}" rx="4" ry="3" fill="#fff8dd" opacity="0.62"/>
       </g>
     </g>
   </g>
