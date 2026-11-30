@@ -68,8 +68,8 @@
   /* ---------- box ---------- */
   .boxwrap{
     position:relative;
-    width:min(78vw, 330px);
-    aspect-ratio:320/300;
+    width:min(72vw, 44vh, 340px);
+    aspect-ratio:1;
     transform:scale(var(--grow));
     transition:transform (.28s cubic-bezier(.34,1.5,.64,1)), opacity .3s ease;
     z-index:3;
@@ -659,7 +659,7 @@
     hitFeedback();
 
     var c = boxCenter();
-    var liftPx = -count * 2.6;
+    var liftPx = -count * 1.35;
     svg.style.setProperty('--lift', liftPx + 'px');
     boxwrap.style.setProperty('--grow', String(1 + count * 0.043));
     stage.style.setProperty('--glow', String(Math.min(1, count * 0.12)));
